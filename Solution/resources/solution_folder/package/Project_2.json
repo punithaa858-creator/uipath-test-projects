@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Project 2",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "4317c3ec-d134-489c-862e-de80cb48ca2f",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "Project 2"
+    },
+    "locks": [],
+    "key": "3937f3fa-c090-4a2c-b3eb-aae51c4dc77e",
+    "files": []
+  }
+}

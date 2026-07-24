@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Test site with log-in  Web Scraper Test Sites",
+  "Type": "Screen",
+  "Id": "vjy9Ujlzp02ScQKi6iDl4A",
+  "Reference": "msfmI_CDfUKHk8WXkOXGvA/vjy9Ujlzp02ScQKi6iDl4A",
+  "ParentRef": "msfmI_CDfUKHk8WXkOXGvA/4Y9k6UP1xUKPfjk7RJqaxA",
+  "Created": "2026-07-16T06:40:17.0817475Z",
+  "Updated": "2026-07-16T06:40:17.0817475Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

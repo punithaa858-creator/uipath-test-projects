@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Test site with log-in  Web Scraper Test Sites and 4 more pages ",
+  "Type": "App",
+  "Id": "XIV1EVcCWUO2lwI97a2Syg",
+  "Reference": "msfmI_CDfUKHk8WXkOXGvA/XIV1EVcCWUO2lwI97a2Syg",
+  "Created": "2026-07-16T06:40:16.8363754Z",
+  "Updated": "2026-07-16T06:40:16.8363754Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

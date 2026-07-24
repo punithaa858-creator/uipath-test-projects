@@ -1,0 +1,6 @@
+{
+  "Name": "string manipulation",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
